@@ -1,0 +1,6 @@
+{
+  "ver": 1,
+  "name": "Dynamic Views",
+  "icon": "layout-grid",
+  "description": "Show many notes inside one note: a collection with its own views, one tag, or all your tags in groups."
+}
