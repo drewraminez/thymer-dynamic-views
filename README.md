@@ -1,7 +1,5 @@
 # Dynamic Views for Thymer
 
-Version 1.0.3 · 29 December 2026 · Free to use and share
-
 Embed a collection as a table, board or gallery right inside a Thymer note. You can also browse tagged lines or organize your tags into groups.
 
 ![The Examples collection embedded in a note as a table with Status and Effort columns](screenshots/collection-table.png)
@@ -10,7 +8,9 @@ Embed a collection as a table, board or gallery right inside a Thymer note. You 
 
 ## How Dynamic Views works
 
-Thymer's Live Queries show a list of matching results inside a note. If you want to see a collection's board, gallery or table there, Dynamic Views bridges that gap by bringing Thymer's own collection views into the note.
+Thymer doesn't currently support embedding collection views directly inside notes. Live Queries show matching results inline as a list, but they don't display a collection's Table, Board, Gallery or Calendar layout.
+
+Dynamic Views bridges that gap by bringing Thymer's own interactive collection views into your notes.
 
 For example, you could show your **Books** collection as a gallery on your reading dashboard. In a weekly note, you could show the same collection in a table filtered to **Currently reading**. Each block normally gets its own copy of the view, so changing the table's filter leaves the gallery alone. Mark a book as finished in either view and the original record updates too.
 
