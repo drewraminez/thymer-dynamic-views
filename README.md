@@ -26,9 +26,21 @@ On a phone, **Filter**, **Sort**, **Group by** and **New** are behind the dots.
 
 ## Installation
 
-On GitHub, choose **Code → Download ZIP** and extract it. Open **COPY-AND-PASTE.html** from the extracted folder. To copy the source directly, open [plugin.js](plugin.js) and [plugin.json](plugin.json).
+Already using Dynamic Views? Follow the [update instructions](#update-it) to avoid installing a second copy.
 
-### Install it for the first time
+### Install from GitHub
+
+This option requires a public repository. On a computer, a workspace admin can install Dynamic Views for the whole workspace.
+
+1. Open **Settings → Plugins → Manage Plugins** in Thymer.
+2. Under **Global Plugins**, choose **Add plugin → Install from URL**.
+3. Paste `https://github.com/drewraminez/thymer-dynamic-views` and click **Load Plugin**.
+4. Review the plugin details and click **Install**.
+5. Open a note, click where you want the block, press **Ctrl+P** and type **Dynamic Views**.
+
+### Install manually
+
+On GitHub, choose **Code → Download ZIP** and extract it. Open **COPY-AND-PASTE.html** from the extracted folder. To copy the source directly, open [plugin.js](plugin.js) and [plugin.json](plugin.json).
 
 1. In Thymer, open **Settings → Plugins → Manage Plugins**.
 2. On the **Global Plugins** tab, choose **Add plugin → Create a plugin**. Not a collection plugin.
@@ -39,6 +51,10 @@ On GitHub, choose **Code → Download ZIP** and extract it. Open **COPY-AND-PAST
 7. Pick one. The block comes in, and your cursor goes to an empty line under it, so you can go on typing.
 
 ### Update it
+
+**Installed from GitHub?** In **Manage Plugins**, click **Check for updates**. If an update is available, click **Update** to review the changes, then **Update** again to apply them.
+
+**Installed manually?** Download and extract the latest ZIP, then follow these steps.
 
 1. Open **COPY-AND-PASTE.html** and click **Copy the plugin code**.
 2. In Thymer, open **Settings → Plugins → Manage Plugins**, then your **Dynamic Views** plugin, and go to **Custom Code**.

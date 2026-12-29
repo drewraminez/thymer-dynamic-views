@@ -1,0 +1,14 @@
+{
+  "id": "drewraminez.dynamic-views",
+  "name": "Dynamic Views",
+  "author": "Drew Raminez",
+  "version": "1.0.3",
+  "type": "global",
+  "description": "Embed collections and browse tags inside your Thymer notes.",
+  "longDescription": "Show a filtered collection inside a note, explore one tag, or organize your tags into groups.\n\nFor example, open a project note, press **Ctrl+P**, choose **Dynamic Views: Insert a collection**, and select a view. Save a filter to show only records for that project.\n\nCollection blocks use Thymer's own views. Editing a record changes it in the original collection. Tag results are read-only.\n\nNo separate account is required. Inline views rely on undocumented editor behavior that may change after a Thymer update.",
+  "homepage": "https://github.com/drewraminez/thymer-dynamic-views",
+  "files": {
+    "config": "plugin.json",
+    "js": "plugin.js"
+  }
+}
