@@ -2,213 +2,231 @@
 
 Version 1.0.3 · 29 December 2026 · Free to use and share
 
-See many notes inside one note: a collection with its own views, one tag, or all your tags in groups. Your notes stay where they are. A block only shows them.
+Embed a collection or browse tagged lines right inside a Thymer note, without writing a search query.
 
-## Quick reference
+For example, you can put a table of notes in a project overview, filter it to that project, and show the same collection as a board in another note. Each block can have its own views and filters.
 
-| I want to… | Do this |
-|---|---|
-| Show a collection in a note | Press **Ctrl+P**, choose **Dynamic Views: Insert a collection**, and pick the collection and the view to start with. |
-| Show everything with one tag | Press **Ctrl+P** and choose **Dynamic Views: Insert a tag**. |
-| Show all my tags | Press **Ctrl+P** and choose **Dynamic Views: Insert all tags**. |
-| Switch the view | Click its name in the row on top. On a phone, tap the name of the view and choose another one. |
-| Add, copy, rename or remove a view | Click the small arrow after the views. |
-| Filter | Click the filter icon, type or pick, and click **Save filter** to keep it. |
-| Search for a moment | Click the magnifier. What you type there is not saved. |
-| Put things in groups | Click **Group by** in the row. |
-| Put tags in groups, with colors and emoji | Click the pencil in the block with all tags. |
-| Fold a block | Click the icon before its name. Click again to unfold. |
-| Make a block higher or lower | Drag the small bar under it. |
-| Open the whole collection, or search for the tag | Click the name of the block. |
-| Take the block away | Click the dots and choose **Remove block**. The notes stay. |
+![The Examples collection embedded in a note as a table with Status and Effort columns](screenshots/collection-table.png)
 
-On a phone, **Filter**, **Sort**, **Group by** and **New** are behind the dots.
+[Installation](#installation) · [Quick start](#quick-start) · [Collections](#collections) · [One tag](#one-tag) · [All tags](#all-tags) · [Troubleshooting](#troubleshooting)
 
 ## Installation
 
-Already using Dynamic Views? Follow the [update instructions](#update-it) to avoid installing a second copy.
+Already using Dynamic Views? [Update your existing installation](#updating) to keep your blocks, views and groups.
 
 ### Install from GitHub
 
-This option requires a public repository. On a computer, a workspace admin can install Dynamic Views for the whole workspace.
+A workspace admin can install Dynamic Views for everyone in the workspace from a computer. Thymer needs a public GitHub repository to load the plugin by URL.
 
-1. Open **Settings → Plugins → Manage Plugins** in Thymer.
+1. In Thymer, open **Settings → Plugins → Manage Plugins**.
 2. Under **Global Plugins**, choose **Add plugin → Install from URL**.
 3. Paste `https://github.com/drewraminez/thymer-dynamic-views` and click **Load Plugin**.
 4. Review the plugin details and click **Install**.
-5. Open a note, click where you want the block, press **Ctrl+P** and type **Dynamic Views**.
 
 ### Install manually
 
-On GitHub, choose **Code → Download ZIP** and extract it. Open **COPY-AND-PASTE.html** from the extracted folder. To copy the source directly, open [plugin.js](plugin.js) and [plugin.json](plugin.json).
+1. On GitHub, choose **Code → Download ZIP** and extract the ZIP.
+2. Open **COPY-AND-PASTE.html** in your browser. It has separate copy buttons for the configuration and code.
+3. In Thymer, open **Settings → Plugins → Manage Plugins**.
+4. Under **Global Plugins**, choose **Add plugin → Create a plugin**.
+5. Paste the contents of [plugin.json](plugin.json) into **Configuration** and [plugin.js](plugin.js) into **Custom Code**.
+6. Click **Save**.
 
-1. In Thymer, open **Settings → Plugins → Manage Plugins**.
-2. On the **Global Plugins** tab, choose **Add plugin → Create a plugin**. Not a collection plugin.
-3. Open **COPY-AND-PASTE.html** in your browser. It has a copy button for each part.
-4. Paste **plugin.json** into **Configuration** and the plugin code into **Custom Code**.
-5. Click **Save**.
-6. Open a note, click in the line where the block should come, press **Ctrl+P** and type **Dynamic Views**.
-7. Pick one. The block comes in, and your cursor goes to an empty line under it, so you can go on typing.
-
-### Update it
+### Updating
 
 **Installed from GitHub?** In **Manage Plugins**, click **Check for updates**. If an update is available, click **Update** to review the changes, then **Update** again to apply them.
 
-**Installed manually?** Download and extract the latest ZIP, then follow these steps.
+**Installed manually?** Replace only the **Custom Code** in your existing plugin. Leave **Configuration** unchanged.
 
-1. Open **COPY-AND-PASTE.html** and click **Copy the plugin code**.
-2. In Thymer, open **Settings → Plugins → Manage Plugins**, then your **Dynamic Views** plugin, and go to **Custom Code**.
-3. Press **Ctrl+A** in the editor, then paste.
-4. Click **Save**.
-5. On your phone, close Thymer completely and open it again.
+1. Download and extract the latest ZIP.
+2. Open **COPY-AND-PASTE.html** and click **Copy the plugin code**.
+3. In Thymer, open **Settings → Plugins → Manage Plugins → Dynamic Views → Custom Code**.
+4. Select all the code in the editor, paste the new code and click **Save**.
+5. If you also use Thymer on your phone, close the app completely and reopen it.
 
-Always update the one you have. Do not install a second copy next to it. Your blocks, views and groups stay.
+## Quick start
 
-## A collection
+Click where you want the block in a note, press **Ctrl+P** and type **Dynamic Views**.
 
-You see Thymer's own page of the collection, inside your note. Table, List, Board, Gallery and Calendar work as they do there, and so do the views that another plugin draws. You can open notes, change properties and make new ones.
+![Thymer command palette showing the three insert commands and the cleanup command](screenshots/commands.png)
 
-### Every block has its own views
+| Command | What it adds |
+|---|---|
+| **Insert a collection** | A collection and the view you choose to start with. |
+| **Insert a tag** | Lines from across your notes that use the selected tag. |
+| **Insert all tags** | A list of your tags with usage counts. |
 
-When you insert a collection, the block gets **its own copy** of the view you pick. So a filter, a sort, a name or other columns in the block stay in that block. The collection itself does not change, and neither do your other blocks.
+After you insert a block, the cursor moves to a blank line below it so you can keep typing.
 
-If a collection manages its own views or refuses to create a copy at insertion, the block can show shared views. A message tells you when this happens. When you duplicate an existing block, wait until the copy has its own views. If you see **Try again**, close any open collection settings first.
+### Block controls
 
-The notes are the same everywhere. Change a note in the block, and it has changed in the collection too.
+| Action | How |
+|---|---|
+| Switch views | Click a view name. On a phone, tap the current view and choose another. |
+| Manage collection views | Click the arrow after the view names. |
+| Filter results | Click the filter icon. Choose **Save filter** to keep the filter for that view. |
+| Search temporarily | Click the magnifying glass. Search text is not saved. |
+| Group results | Choose **Group by** where available. |
+| Collapse or expand a block | Click the icon before the block name. |
+| Resize a block | Drag the bar below it. |
+| Open the collection or search for the tag | Click the block name. |
+| Remove a block | Open the **…** menu and choose **Remove block**. Your notes stay in Thymer. |
 
-### The small arrow after the views
+On a phone, open **…** for **Filter**, **Sort**, **Group by** and **New**. View settings are available on desktop.
 
-- **New empty view:** a table, list, board, gallery or calendar, only for this block. Thymer starts a new table with only the title. Use the settings icon to add columns.
-- **Copy from the collection:** a copy of one of its views, with its columns, sort and settings.
-- **Rename view:** only the name in this block.
-- **Update view defaults:** shows after you sort or change columns. Thymer keeps such a change only when you say so.
-- **Remove view:** takes the view out of this block. The message has an **Undo**. A block always keeps one view.
+## Collections
 
-You can also click a view with the right mouse button for Thymer's own menu.
+Collection blocks use Thymer's own Table, List, Board, Gallery and Calendar views. They can also display custom views from other plugins.
 
-### Filter
+**Editing a note in a block updates the original note.** You can also create notes and change properties directly in the block.
 
-The filter icon opens Thymer's filter box in the block. What you type works at once. **Save filter** keeps it for that view, and the icon turns green. To take it away, open it again, empty the box and save.
+### How views work
 
-### Groups
+When you insert a collection, Dynamic Views copies the starting view for that block. You can change its name, filters, sorting and columns without changing the original view or another block.
 
-In a **List** the row has **Group by**. The groups are Thymer's own. You can group by a property with one value. For groups in columns, use a **Board**.
+Some collections manage their own views or prevent copying. In that case, a message lets you know the block is using shared views. If you duplicate a block, let the copy finish creating its views before editing them. If you see **Try again**, close any open collection settings and retry.
+
+Click the arrow after the view names to manage views. You can also right-click a view for Thymer's own menu.
+
+| Option | What it does |
+|---|---|
+| **New empty view** | Creates a view for this block. New tables start with the title column. Use the settings icon to add columns. |
+| **Copy from the collection** | Copies a collection view with its columns, sort order and settings. |
+| **Rename view** | Changes the view name in this block. |
+| **Update view defaults** | Saves changes to sorting or columns for the next time you open the view. |
+| **Remove view** | Removes a view from the block. Select **Undo** in the confirmation message to restore it. Each block keeps at least one view. |
+
+### Filters and groups
+
+Click the filter icon to preview results as you type. Choose **Save filter** to keep the filter. To clear it, empty the filter box and save again.
+
+In **List**, choose **Group by** to group notes by a single-value property. Use **Board** to show groups as columns.
+
+![The Examples collection in Board view grouped by status](screenshots/collection-board.png)
 
 ## One tag
 
-A block for a tag shows every line that has the tag, with the lines under it, from all your notes. The newest ones come first. Click one, and that note opens at that line. **Ctrl+click** opens it in a panel next to your note.
+A tag block shows matching lines across your notes, newest first. It includes nested lines and shows the whole note when the tag appears in a note property.
+
+![Wall view showing a line tagged Demo from the Editor note](screenshots/tag-wall.png)
+
+Tag results are read-only. Click a result to edit it in the original note, or **Ctrl+click** to open it in a side panel.
 
 | View | What you see |
 |---|---|
-| Wall | Cards with the whole text, the lines under it and the first picture. |
-| List | One row for each line, with the name of its note. |
-| Table | The line, its note, the collection and when it was changed. |
-| Board | The same cards in columns. |
+| Wall | Cards with the full text, nested lines and the first image. |
+| List | One row per matching line with the note name. |
+| Table | The line, note, collection and last modified time. |
+| Board | Cards arranged in columns by group. |
 
-- **Sort:** newest, oldest, or by the name of the note (its page).
-- **Group by:** Page, Collection, or To do and done. The Board uses this for its columns. Click the name of a group to fold it.
-- **Notes with the tag in a property** are there too, as a whole note.
-- This block only reads. To change a line, click it and change it in its own note.
+Sort by newest, oldest or note name. Under **Group by**, choose **Page**, **Collection** or **To do and done**. Click a group name to collapse it.
 
-## All your tags
+## All tags
 
-Every tag you have, as small labels, with how often you use it. If the count reaches the search limit, a plus sign means at least that many uses. An ellipsis means the count is unknown. Open the tag to see its results.
+Browse tags by name and usage count. A **+** after a count means the search reached its limit, so there may be more matches. An **…** means the count is unknown.
 
-- **Click a tag**, and its lines show right under the tags. Click another tag to switch, or the same one again to close it.
-- While a tag is open, the row on top is for its lines: Wall, List, Table, Board, sort, groups and filter. Every tag remembers its own view.
-- **Search:** click the magnifier and type a part of the name.
+![Six tags with their usage counts and the Put them in groups button](screenshots/all-tags.png)
 
-### Make groups
+Click a tag to see its results below the list. Click another to switch, or click the same tag again to close it. Each tag remembers its own view.
 
-1. Click the pencil. On a phone: tap the dots, then **Groups, colors and emoji**.
-2. Click the tags that belong together.
-3. Click **Put in a group**, and choose a group or make a new one.
-4. Want an emoji on a tag? Choose the tag and click **Emoji**.
-5. Click the name of a group for its color, its name and its place, or to remove it. A group without tags goes away by itself.
+With a tag open, the toolbar controls its layout, sorting, grouping and filters. To find a tag by name, close the results and click the magnifying glass.
+
+### Organize tags
+
+1. Click the pencil. On a phone, open **… → Groups, colors and emoji**.
+2. Select the tags you want to group.
+3. Click **Put in a group** and choose an existing group or create one.
+4. To add an emoji, select a tag and click **Emoji**.
+5. Click a group name to change its color, rename it, move it or remove it.
 6. Click **Done**.
 
-Your tags do not change. Groups, colors and emoji are only in the block, and every block has its own. A new block starts without groups. **No group** is the name above the tags that you didn't put in a group yet. Without any groups it is not there.
-
-## Your screen
-
-- **Only the first part.** A long block shows its first part, with a button **Show all**. A block has no scroll bar of its own, so your note scrolls as always.
-- **The colors** come from your Thymer theme. Green means in use: a filter, a sort or a group.
-- **On a phone** you see the same block with the same views. Insert and set it up on a computer if you can, that is easier.
-- **View settings** are only on the computer, because Thymer has them only there.
+Groups, colors and emoji apply only to this block. Each new block starts without groups. Once you create a group, unassigned tags appear under **No group**. Empty groups disappear automatically.
 
 ## Where your data lives
 
-| What | Where |
+| Data | Location |
 |---|---|
-| Your notes | In Thymer, unchanged. They are never copied. |
-| A block | One normal line in your note: a link to the collection, the tag itself, or the word Tags. An invisible label on that line says how you want to see it. |
-| The views of a collection block | In the settings of that collection, as hidden views. |
-| Groups, colors and emoji | On the line of the block, so they come along to your other devices. |
-| Pictures on cards | Only in memory, until you close Thymer. |
+| Notes | The original notes in Thymer. Dynamic Views doesn't create separate copies. |
+| Blocks | A line in your note containing a collection link, a tag or the word Tags. A hidden label stores the display settings. |
+| Collection views | Hidden views in the collection settings. |
+| Tag groups, colors and emoji | On the block's line, so they sync across devices. |
+| Card images | In memory until you close Thymer. |
 
-Dynamic Views has no separate account, key or analytics. When the banner of a note is a web address, the card requests the image directly from that site.
+Dynamic Views requires no separate account or API key and has no analytics. If a note uses a web address for its banner, the card loads that image directly from the hosting site.
 
-**If you remove the plugin**, your notes stay as they are. A collection block is a normal link again, and a tag block is a normal tag.
+### Removing blocks and unused views
 
-**After Remove block:** the hidden views of that block stay in the collection, so that Undo can bring them back. They do no harm. To delete them for good, press **Ctrl+P** and choose **Dynamic Views: Clean up after removed blocks**. A message shows the list, with **Delete** and **Keep**. Wait for all your devices to sync before cleaning up. The command checks notes for other copies using those views and also finds unlinked copies left by interrupted saves. If it cannot check every note, it stops. (**Remove view** is for one view of a block you keep. That one is gone at once.)
+**Remove block** leaves the block's hidden views in the collection so you can undo the removal. **Remove view** removes an individual view from a block you keep.
 
-## Good to know
+To delete unused views permanently, wait for all your devices to sync. Then press **Ctrl+P** and choose **Dynamic Views: Clean up after removed blocks**. Review the list and choose **Delete** or **Keep**.
 
-- **Four collections at the same time.** On a computer up to four collection blocks are open at once. Fold one, or scroll on, and the next one opens. Tag blocks have no such limit.
-- **Focus Mode:** collection blocks open again when you leave it.
-- **Up to 2,000 lines** of one tag are read, and they are drawn 60 at a time.
-- **Tasks** show in a tag block when they have that tag. A collection shows notes, not tasks.
-- **Subtags:** Thymer has no parent and child tags. So `#home/garden` is just a tag with a slash in its name.
-- **Tried in Thymer on Windows and on an Android phone.** Not tried yet on a Mac, an iPhone or a tablet. Start with a note that doesn't matter.
-- **A Thymer update can break it.** Thymer has no official way to show a page inside a note, so the plugin uses parts that are not in its documentation. When something stops working, the block says so. Your notes are safe, and the link in the line still works.
+The cleanup command checks whether other blocks still use those views. It also finds unused copies left by interrupted saves. If it can't check every note, it stops.
+
+If you uninstall Dynamic Views, your notes remain in Thymer. Collection blocks appear as links again and tag blocks appear as tags.
+
+## Compatibility and limits
+
+Dynamic Views has been tested on Windows and Android. macOS, iPhone and tablet support is untested.
+
+Embedding collections relies on undocumented parts of Thymer's editor. A Thymer update could affect how blocks display. If a collection view fails to load, you can still open the collection through its link.
+
+- On desktop, up to four collection blocks can be open at once. Collapse one or scroll past it to open another. This limit doesn't apply to tag blocks.
+- Collection blocks reopen when you leave Focus Mode.
+- Long blocks show a **Show all** button and scroll with the note.
+- Blocks follow your Thymer theme. Green icons indicate active filters, sorting or grouping.
+- Tag blocks read up to 2,000 matching lines per tag and display them in batches of 60.
+- Tagged tasks appear in tag results. Collection blocks display notes.
+- A slash is part of the tag name. For example, `#home/garden` is a single tag.
 
 ## Troubleshooting
 
 | What you see | What to do |
 |---|---|
-| The commands are not in the list | Check that the plugin is a Global plugin and is switched on. Save the code again and restart Thymer. |
-| "Open a note first…" | Click in a line of a note, and then press **Ctrl+P**. |
-| The block came at the end of the note | There was no cursor in the note. Next time, click in the line first. |
-| There is no line under an old block to type in | Click in the empty space under the block and press **Enter**. A new block gets an empty line by itself. |
-| "Only 4 collections can be open at the same time…" | Fold one of the others, or scroll on. |
-| "Thymer has 10 pages open…" | Close a panel, or fold another block. |
-| "You have an empty panel open…" | Close that panel, or open a note in it. |
-| "The settings of this collection are open…" | Save or close the settings of the collection, and try again. |
-| "This filter is not finished yet…" | Pick a property, then **Equals**, and then a value. |
-| "Thymer's view didn't open here…" | Click **Try again** or restart Thymer. The link still works. |
-| "This line has changed or contains extra text…" | Move any extra writing to its own line. The block stays in place until the line only contains the block. |
-| "Thymer didn't let me remove this block…" | There are lines nested under it. Move those out first. |
-| "This tab is a shortcut to a page…" | Such a view can't show in a block. Click the name to open it. |
-| Tags are there without numbers | The numbers come a moment later. With many notes that takes longer. |
-| A command is there twice | Two copies are installed. Remove the older one. Line 1 of the code has the version. |
+| Commands are missing | Check that Dynamic Views is enabled under **Global Plugins**. For a manual installation, save the code again and restart Thymer. |
+| “Open a note first…” | Click a line in a note before pressing **Ctrl+P**. |
+| The block appears at the end of the note | Click the line where you want the block before opening the command palette. |
+| There's no blank line below an older block | Click the empty space below the block and press **Enter**. |
+| “Only 4 collections can be open at the same time…” | Collapse another collection block or scroll past it. |
+| “Thymer has 10 pages open…” | Close a panel or collapse another block. |
+| “You have an empty panel open…” | Close the empty panel or open a note in it. |
+| “The settings of this collection are open…” | Save or close the collection settings and try again. |
+| “This filter is not finished yet…” | Choose a property, **Equals** and a value. |
+| “Thymer's view didn't open here…” | Click **Try again** or restart Thymer. You can also open the collection link. |
+| “This line has changed or contains extra text…” | Move extra text to a separate line so only the block remains. |
+| “Thymer didn't let me remove this block…” | Move any nested lines out from under the block first. |
+| “This tab is a shortcut to a page…” | Click the tab name to open the page separately. |
+| Tags appear without counts | Allow time for the counts to load, especially in large workspaces. |
+| Commands appear twice | Check for duplicate installations. Compare the versions on the first line of each plugin's code before removing the older copy. |
 
 ## Version history
 
 | Version | What changed |
 |---|---|
-| 1.0.3 | Safer copying, cleanup, removal and saving across devices. Custom views remember their source after a restart. Large tag counts and tags named constructor display correctly. |
-| 1.0.2 | After you insert a block, your cursor is in an empty line under it, so you can go on typing. Before, it stayed on the name of the block. |
-| 1.0.1 | Repaired: after the clean-up command you could not type any more for a while. A group of tags that you removed came back in a new block. Now every block with all tags starts without groups. |
-| 1.0.0 | The first finished version, with this guide. All tags are small labels now, and the menus have no doubles any more. |
+| 1.0.3 | Improved copying, cleanup, removal and saving across devices. Custom views remember their source after a restart. Fixed large tag counts and the display of tags named `constructor`. |
+| 1.0.2 | Inserting a block now places the cursor on a blank line below it. |
+| 1.0.1 | Fixed a typing delay after cleanup and prevented deleted tag groups from reappearing in new blocks. |
+| 1.0.0 | First stable release. Added compact tag labels and removed duplicate menu entries. |
 
-<details><summary>How it grew</summary>
+<details><summary>Earlier versions</summary>
 
 | Version | What changed |
 |---|---|
-| 0.12 | The tags stay in sight, and the lines of a tag come under them. |
-| 0.11 | All tags in groups, with colors and emoji. Remove view. |
-| 0.10 | Group by. Your note stays in its place after a change. |
-| 0.9 | One tag, as Wall, List, Table or Board. |
-| 0.8 | Collections on the phone. |
-| 0.7 | A filter in the block. |
-| 0.5 and 0.6 | Views as tabs, copies of a view, no scroll bar in the block, one calm row on top. |
-| 0.2 to 0.4 | Every block its own views. Remove block. |
-| 0.1 | The first test: a collection inside a note. |
+| 0.12 | Tag results open below the tag list. |
+| 0.11 | Added tag groups, colors, emoji and **Remove view**. |
+| 0.10 | Added grouping and preserved scroll position after changes. |
+| 0.9 | Added Wall, List, Table and Board layouts for individual tags. |
+| 0.8 | Added mobile support for collections. |
+| 0.7 | Added filters inside blocks. |
+| 0.5–0.6 | Added view tabs, view copying and a single toolbar. Blocks scroll with the note. |
+| 0.2–0.4 | Added independent views and block removal. |
+| 0.1 | Introduced embedded collections. |
 
 </details>
 
 ## Credits
 
-The idea comes from the embeds and tags of **Capacities**, and the look from **Obsidian Bases**. This plugin is not made by or connected to Thymer, Capacities or Obsidian.
+I took inspiration from how **Capacities** handles embeds and tags, and from the layout of **Obsidian Bases**.
 
-Showing Thymer's own page inside a note is based on **Reference Extravaganza 3.5.1** by **Parham Shafti** (github.com/parham-shafti/thymer-reference-extravaganza), used under the MIT License. The full license text is at the top of the plugin code. Keep it there when you share or change the plugin.
+To show live collections inside notes, I adapted the embedding code from my **Note Blocks** plugin. That code is based on [Reference Extravaganza 3.5.1](https://github.com/parham-shafti/thymer-reference-extravaganza) by **Parham Shafti** and is used under the [MIT License](plugin.js#L60-L76).
+
+Dynamic Views is an independent community plugin and is not affiliated with Thymer, Capacities or Obsidian.
