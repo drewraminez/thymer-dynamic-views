@@ -2,13 +2,30 @@
 
 Version 1.0.3 · 29 December 2026 · Free to use and share
 
-Embed a collection or browse tagged lines right inside a Thymer note, without writing a search query.
-
-For example, you can put a table of notes in a project overview, filter it to that project, and show the same collection as a board in another note. Each block can have its own views and filters.
+Embed a collection as a table, board or gallery right inside a Thymer note. You can also browse tagged lines or organize your tags into groups.
 
 ![The Examples collection embedded in a note as a table with Status and Effort columns](screenshots/collection-table.png)
 
-[Installation](#installation) · [Quick start](#quick-start) · [Collections](#collections) · [One tag](#one-tag) · [All tags](#all-tags) · [Troubleshooting](#troubleshooting)
+[Compare features](#compare-features) · [Installation](#installation) · [Quick start](#quick-start) · [Collections](#collections) · [One tag](#one-tag) · [All tags](#all-tags) · [Troubleshooting](#troubleshooting)
+
+## How Dynamic Views works
+
+Thymer's Live Queries show a list of matching results inside a note. If you want to see a collection's board, gallery or table there, Dynamic Views bridges that gap by bringing Thymer's own collection views into the note.
+
+For example, you could show your **Books** collection as a gallery on your reading dashboard. In a weekly note, you could show the same collection in a table filtered to **Currently reading**. Each block normally gets its own copy of the view, so changing the table's filter leaves the gallery alone. Mark a book as finished in either view and the original record updates too.
+
+To get started, pick a collection and a view, or choose a tag. Dynamic Views builds tag searches for you. Collection views use Thymer's own filters and query syntax, so you can start with an existing view and refine it in the block.
+
+## Compare features
+
+| | [Dynamic Collections](https://thymer.com/docs/collections/dynamic-collections) | [Live Queries](https://thymer.com/docs/search-and-navigation/live-queries) | Dynamic Views |
+|---|---|---|---|
+| **Where it appears** | In its own collection | Inside a note | Inside a note |
+| **What it shows** | Pages from one or more collections | Matching lines, tasks or pages | One collection, one tag or all tags per block |
+| **Layout** | Table, List, Board, Gallery or Calendar | A list of results | Collection views, or Wall, List, Table or Board for tag results |
+| **How you set it up** | Choose source collections and optional filters | Enter a query or drag in a search | Pick a collection and view, or choose a tag option |
+
+Use **Dynamic Collections** to bring pages from several collections together, **Live Queries** for a list of matches in a note, or **Dynamic Views** to work with a collection's layout or browse tags there.
 
 ## Installation
 
