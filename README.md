@@ -223,10 +223,16 @@ Embedding collections relies on undocumented parts of Thymer's editor. A Thymer 
 
 </details>
 
+## License
+
+Dynamic Views for Thymer is licensed under the [MIT License](LICENSE).
+
+Copyright © 2026 Drew Raminez.
+
 ## Credits
 
 I took inspiration from how **Capacities** handles embeds and tags, and from the layout of **Obsidian Bases**.
 
-To show live collections inside notes, I adapted the embedding code from my **Note Blocks** plugin. That code is based on [Reference Extravaganza 3.5.1](https://github.com/parham-shafti/thymer-reference-extravaganza) by **Parham Shafti** and is used under the [MIT License](plugin.js#L60-L76).
+I adapted the embedding approach from my **Note Blocks** plugin. Thanks to **Parham Shafti**, whose [Reference Extravaganza 3.5.1](https://github.com/parham-shafti/thymer-reference-extravaganza) inspired that approach. His [copyright and MIT license notice](plugin.js#L60-L76) is included in the plugin code.
 
 Dynamic Views is an independent community plugin and is not affiliated with Thymer, Capacities or Obsidian.
